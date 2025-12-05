@@ -1,0 +1,121 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6rem;
+    color: rgb(84, 131, 64);
+    background: linear-gradient(135deg, rgb(158, 207, 136) 0%, rgb(84, 131, 64) 100%);
+}
+
+main{
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 0 2rem;
+}
+
+footer{
+
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 1rem 0;
+    margin-top: 3rem;
+}
+
+.formulario-section{
+    background: white;
+    padding: 2rem;
+    border-radius: 10px;
+}
+
+.formulario-section h2{
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+fieldset{
+    border: 2px groove rgb(204, 204, 204);
+    border-radius: 8px;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+legend{
+    font-weight: bold;
+    padding: 0 0.5rem;
+    text-align: center;
+    
+}
+
+label{
+    margin-bottom: 0.5rem;
+    display: block;
+    font-weight: 500;
+
+}
+
+input, select, textarea{
+    width: 100%;
+    padding: 0.8rem;
+    border: 1px solid;
+    border-radius: 5px;
+    font-size: 1rem;
+    margin-bottom: 1rem;
+    transition: border-color 0.9s;
+}
+
+input:focus, select:focus, textarea:focus{
+    outline: none;
+    border-color: #667eea;
+    box-shadow: 0 0 5px rgba(102, 126, 234, 0.3);
+}
+
+.radio-group, .checkbox-group{
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1rem;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.radio-group input, .checkbox-group input{
+    width: auto;
+    margin-right: 0.5rem;
+    margin-bottom: 0;
+}
+
+.radio-group label, .checkbox-group label{
+    display: flex;
+    align-items: center;
+    margin-bottom: 0;
+}
+
+.botoes{
+    text-align: center;
+    margin-top: 2rem;
+}
+
+button{
+    background: linear-gradient(135deg, rgb(158, 207, 136) 0%, rgb(84, 131, 64) 100%);
+    color: aliceblue;
+    padding: 1rem 2rem;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+    margin: 0 0.5rem;
+    transition: transform 0.2s;    
+}
+
+button:hover{
+    transform: translateY(-2px);
+}
+
+button[type="reset"] {
+    background: gray;
+}
+
